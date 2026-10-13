@@ -13,7 +13,6 @@ public class SomaDeNumeros {
         for (int valor : valores){
             soma += valor;
         }
-
         System.out.println("A soma total das receitas é: " + soma);
     }
 }

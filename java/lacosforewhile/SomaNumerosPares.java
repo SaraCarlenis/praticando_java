@@ -5,7 +5,6 @@ import java.util.Scanner;
 public class SomaNumerosPares {
     public static void main(String[] args) {
         Scanner leia = new Scanner(System.in);
-
         System.out.println("Digite um número de (1 a 1000): ");
 
         if (!leia.hasNextInt()) { //pergunta: “o próximo valor que o usuário digitou é um número inteiro?

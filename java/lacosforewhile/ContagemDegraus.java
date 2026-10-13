@@ -16,5 +16,4 @@ public class ContagemDegraus {
         System.out.println("Você chegou ao topo!");
         leia.close();
     }
-
 }
