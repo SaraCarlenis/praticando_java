@@ -10,10 +10,13 @@ public class AprovacaoDisciplina {
         System.out.println("*******  Seja Bemvindo ao site da escola *******");
         System.out.println("Por favor informe seu nome e sobrenome: ");
         String nomeCompleto = leia.nextLine();
+        System.out.println("****** Por favor informe a nota do primeiro semestre: ******");
+        double nota1 = leia.nextDouble();
+        System.out.println("****** Por favor informe a nota do segundo semestre: ******");
+        double nota2 = leia.nextDouble();
+        System.out.println("****** Por favor informe a nota do terceiro semestre: ******");
+        double nota3 = leia.nextDouble();
 
-        double nota1 = obterNotaValida(leia, "****** Por favor informe a nota do primeiro semestre: ******");
-        double nota2 = obterNotaValida(leia, "****** Por favor informe a nota do segundo semestre: ******");
-        double nota3 = obterNotaValida(leia, "****** Por favor informe a nota do segundo terceito: ******");
         double media = (nota1 + nota2 + nota3) / 3;
 
         if(media >= 7.0){
@@ -25,17 +28,5 @@ public class AprovacaoDisciplina {
         }
 
     leia.close();
-    }
-
-    static double obterNotaValida(Scanner scanner, String mensagem) {
-        System.out.println(mensagem);
-        double nota = scanner.nextDouble();
-
-        while (nota < 0 || nota > 10) {
-            System.out.println("Nota inválida! Digite uma nota entre 0 e 10:");
-            nota = scanner.nextDouble();
-        }
-
-        return nota;
     }
 }
